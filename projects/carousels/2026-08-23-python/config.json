@@ -1,0 +1,51 @@
+{
+  "backgrounds": [
+    "assets/carousel-backgrounds/inbox/1.png",
+    "assets/carousel-backgrounds/inbox/2.png",
+    "assets/carousel-backgrounds/inbox/3.png",
+    "assets/carousel-backgrounds/inbox/4.png",
+    "assets/carousel-backgrounds/inbox/5.png",
+    "assets/carousel-backgrounds/inbox/6.png"
+  ],
+  "out_dir": "projects/carousels/2026-08-23-python",
+  "cover": {
+    "title_lines": [
+      [{"text": "best youtube videos", "underline": true}],
+      [{"text": "to learn"}, {"text": "python", "color": "accent"}]
+    ],
+    "subtitle": [{"text": "the exact videos i'd send a friend starting from zero"}],
+    "proof_graphic": "assets/carousel-brand/github-graph.png",
+    "proof_logo": "assets/carousel-brand/github-logo-white.png"
+  },
+  "outro": {
+    "profile_card": "assets/carousel-brand/ig-profile-card.png",
+    "lines": ["want the full list?", "follow + comment"],
+    "cta_word": "PYTHON"
+  },
+  "videos": [
+    {
+      "rank": 1,
+      "title": "Learn Python - Full Course for Beginners (freeCodeCamp)",
+      "screenshot": null,
+      "description": "a single 4.5 hour course covering every core building block, variables, loops, functions, oop, file handling, then locking it in with 5 small projects like a calculator and a tic tac toe game. the most watched python tutorial on youtube for a reason"
+    },
+    {
+      "rank": 2,
+      "title": "Python for Beginners - Full Course (Programming with Mosh)",
+      "screenshot": null,
+      "description": "mosh's 6 hour crash course trades theory for practice, moving fast through syntax, data structures and functions with tight no fluff explanations. good pick if the freecodecamp pace feels slow, same ground, more concise"
+    },
+    {
+      "rank": 3,
+      "title": "The Complete Python Course For Beginners (Tech With Tim)",
+      "screenshot": null,
+      "description": "tim's full course adds file handling, error handling and a proper intro to oop that the first two courses only skim. watch this after your first course to fill the gaps before you try to build anything real"
+    },
+    {
+      "rank": 4,
+      "title": "Python OOP Tutorial 1: Classes and Instances (Corey Schafer)",
+      "screenshot": null,
+      "description": "the video every python dev eventually gets linked once their code turns into a mess of dictionaries and functions. corey walks through classes, instances and attributes from scratch, this is where beginner python starts turning into python you'd actually ship"
+    }
+  ]
+}
