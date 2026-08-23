@@ -1,0 +1,19 @@
+nobody tells you which python tutorial to actually watch so you end up bouncing between 5 different ones and finishing none of them
+
+here are the 4 i'd send a friend starting from zero, in the order i'd watch them
+
+1. Learn Python - Full Course for Beginners (freeCodeCamp)
+the most watched python tutorial on youtube. 4.5 hours, covers every core building block and locks it in with small projects like a calculator and tic tac toe
+
+2. Python for Beginners - Full Course (Programming with Mosh)
+same ground as freecodecamp but faster and more concise, good if the first course felt slow
+
+3. The Complete Python Course For Beginners (Tech With Tim)
+fills the gaps the first two skim, file handling, error handling, a real intro to oop
+
+4. Python OOP Tutorial 1: Classes and Instances (Corey Schafer)
+the video every python dev gets linked once their code turns into a mess of dictionaries and functions. this is where beginner python starts turning into python you'd actually ship
+
+comment PYTHON and I'll send you all these resources
+
+#softwareengineer #csmajor #python
