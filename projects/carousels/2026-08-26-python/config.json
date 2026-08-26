@@ -1,0 +1,47 @@
+{
+  "backgrounds": [
+    "assets/carousel-backgrounds/inbox/1.png",
+    "assets/carousel-backgrounds/inbox/2.png",
+    "assets/carousel-backgrounds/inbox/3.png",
+    "assets/carousel-backgrounds/inbox/4.png",
+    "assets/carousel-backgrounds/inbox/5.png",
+    "assets/carousel-backgrounds/inbox/5.png"
+  ],
+  "out_dir": "projects/carousels/2026-08-26-python",
+  "cover": {
+    "title_lines": [
+      [{"text": "best youtube videos"}],
+      [{"text": "to learn"}, {"text": "python", "color": "accent", "underline": true}]
+    ],
+    "subtitle": [{"text": "4 channels every cs student should know"}],
+    "proof_graphic": "assets/carousel-brand/github-graph.png",
+    "proof_logo": "assets/carousel-brand/github-logo-white.png"
+  },
+  "outro": {
+    "profile_card": "assets/carousel-brand/ig-profile-card.png",
+    "lines": ["want all 4 videos?", "follow + comment"],
+    "cta_word": "PYTHON"
+  },
+  "videos": [
+    {
+      "rank": 1,
+      "title": "freeCodeCamp - Learn Python: Full Course for Beginners",
+      "description": "the most watched python intro on youtube, over 4 hours covering syntax, data structures, and four small projects like a calculator and a guessing game. start here if you've never written a line of python."
+    },
+    {
+      "rank": 2,
+      "title": "Programming with Mosh - Python Full Course for Beginners [2025]",
+      "description": "a tighter 2 hour pass through the same fundamentals from one of the most watched coding instructors on youtube. good second watch once the freecodecamp course feels slow, or a faster refresher if you already know another language."
+    },
+    {
+      "rank": 3,
+      "title": "Corey Schafer - Python OOP Tutorial 1: Classes and Instances",
+      "description": "the video most bootcamp grads point to when oop finally clicks. explains why classes exist and how instances actually work under the hood, not just the syntax."
+    },
+    {
+      "rank": 4,
+      "title": "ArjanCodes - 10 Python Anti-Patterns That Are Breaking Your Code",
+      "description": "breaks down habits that pass code review but quietly make code harder to test and maintain. the deep dive for people past \"i know python\" who want to write like an engineer."
+    }
+  ]
+}

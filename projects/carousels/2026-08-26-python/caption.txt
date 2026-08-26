@@ -1,0 +1,19 @@
+you don't need a $500 bootcamp to learn python
+
+these are the exact 4 videos i'd watch if i was starting from zero right now
+
+1. freeCodeCamp - Learn Python: Full Course for Beginners
+the most watched python intro on youtube, over 4 hours covering syntax, data structures, and four small projects like a calculator and a guessing game
+
+2. Programming with Mosh - Python Full Course for Beginners [2025]
+a tighter 2 hour pass through the same fundamentals, good second watch once the freecodecamp course feels slow
+
+3. Corey Schafer - Python OOP Tutorial 1: Classes and Instances
+the video most bootcamp grads point to when oop finally clicks
+
+4. ArjanCodes - 10 Python Anti-Patterns That Are Breaking Your Code
+the deep dive for people past "i know python" who want to write like an engineer
+
+comment PYTHON and i'll send you all these resources
+
+#softwareengineer #csmajor #python
