@@ -1,0 +1,14 @@
+4 youtube videos that will actually teach you python in 2026
+
+no fluff, no 10 hour rambling for the sake of it, just the videos id send a friend starting from zero
+
+1. freecodecamp - learn python, full course
+2. programming with mosh - python full course for beginners
+3. tech with tim - the complete python course for beginners
+4. corey schafer - python oop tutorial 1, classes and instances
+
+start at 1, work down. by the time you hit corey schafer's video you'll actually understand what a class is instead of just copying syntax
+
+comment PYTHON and i'll send you all these resources
+
+#softwareengineer #csmajor #python
