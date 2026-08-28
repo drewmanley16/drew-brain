@@ -1,0 +1,21 @@
+the 4 youtube videos i'd actually watch if i was learning python from zero
+
+python is still the language recruiters ask about the most, and it's genuinely the easiest one to get a real project working in
+
+here's the order i'd watch these in:
+
+1. cs dojo - python tutorial for absolute beginners #1
+the actual starting point if you've never coded before, slow enough that nothing feels confusing on lesson one
+
+2. freecodecamp - python for beginners (full course)
+beau carnes' full course, variables through classes in one sitting. if you only watch one video on this list, watch this one
+
+3. sentdex - introduction to python 3 programming tutorial
+a second explanation of the fundamentals for when the first version doesn't fully click
+
+4. corey schafer - python oop tutorial 1: classes and instances
+once you know the basics, this is the actual next step. industry standard for learning oop in python
+
+comment PYTHON and i'll send you all these resources
+
+#softwareengineer #csmajor #python
