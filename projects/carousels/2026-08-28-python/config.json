@@ -1,0 +1,47 @@
+{
+  "backgrounds": [
+    "assets/carousel-backgrounds/inbox/1.png",
+    "assets/carousel-backgrounds/inbox/2.png",
+    "assets/carousel-backgrounds/inbox/3.png",
+    "assets/carousel-backgrounds/inbox/4.png",
+    "assets/carousel-backgrounds/inbox/5.png",
+    "assets/carousel-backgrounds/inbox/1.png"
+  ],
+  "out_dir": "projects/carousels/2026-08-28-python",
+  "cover": {
+    "title_lines": [
+      [{"text": "best youtube videos", "underline": true}],
+      [{"text": "to learn"}, {"text": "python", "color": "accent"}]
+    ],
+    "subtitle": [{"text": "all free, all actually worth your time"}],
+    "proof_graphic": "assets/carousel-brand/github-graph.png",
+    "proof_logo": "assets/carousel-brand/github-logo-white.png"
+  },
+  "outro": {
+    "profile_card": "assets/carousel-brand/ig-profile-card.png",
+    "lines": ["want the full list?", "follow + comment"],
+    "cta_word": "PYTHON"
+  },
+  "videos": [
+    {
+      "rank": 1,
+      "title": "Python Tutorial for Absolute Beginners #1",
+      "description": "the actual starting point if you've never written a line of code. cs dojo explains variables and print statements slow enough that nothing feels confusing on lesson one."
+    },
+    {
+      "rank": 2,
+      "title": "Python for Beginners - Full Course",
+      "description": "freecodecamp's full course from beau carnes, variables through classes in one sitting. if you only watch one video on this list, watch this one."
+    },
+    {
+      "rank": 3,
+      "title": "Introduction to Python 3 Programming Tutorial",
+      "description": "a second explanation of the fundamentals from sentdex, a channel that's been teaching python for over a decade. good for when the first version doesn't fully click."
+    },
+    {
+      "rank": 4,
+      "title": "Python OOP Tutorial 1: Classes and Instances",
+      "description": "once you know the basics, this is where you start writing real python. corey schafer's oop series is the industry standard next step after any beginner course."
+    }
+  ]
+}
